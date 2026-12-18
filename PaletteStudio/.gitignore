@@ -1,6 +1,23 @@
+# Виртуальное окружение
 .venv/
+venv/
+env/
+
+# Кэш Python
 __pycache__/
 *.py[cod]
+
+# Кэш тестирования
 .pytest_cache/
+
+# Локальная база данных
 palette_studio.db
+
+# Секреты
 .env
+.env.*
+
+# Временные файлы
+*.log
+.DS_Store
+Thumbs.db
