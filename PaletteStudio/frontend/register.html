@@ -1,0 +1,69 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Регистрация — Palette Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<nav class="nav">
+    <a class="brand" href="/">Palette<span>Studio</span></a>
+    <div class="navlinks">
+        <a href="/">Главная</a>
+        <a href="/generator.html">Генератор</a>
+        <a href="/contrast.html">Контрастность</a>
+        <a href="/history.html">Мои палитры</a>
+        <a href="/login.html">Войти</a>
+    </div>
+</nav>
+
+<main class="container">
+    <section class="card form">
+        <div class="eyebrow">Добро пожаловать</div>
+        <h1>Создай свой аккаунт</h1>
+        <p class="lead">
+            Зарегистрируйся, чтобы сохранять палитры,
+            возвращаться к ним и экспортировать свои цветовые решения.
+        </p>
+        <div class="field">
+            <label for="email">Email</label>
+            <input
+                id="email"
+                type="email"
+                placeholder="name@example.com"
+                autocomplete="email"
+                required
+            >
+        </div>
+        <div class="field">
+            <label for="password">Пароль</label>
+            <input
+                id="password"
+                type="password"
+                placeholder="Не менее 8 символов"
+                autocomplete="new-password"
+                minlength="8"
+                required
+            >
+        </div>
+        <button class="btn" onclick="register()">
+            Создать аккаунт
+        </button>
+        <p id="message" class="message" aria-live="polite"></p>
+        <p class="form-footer">
+            Уже зарегистрирована?
+            <a href="/login.html">Войти</a>
+        </p>
+    </section>
+</main>
+
+<footer class="footer">
+    Palette Studio · учебный проект по Python и ООП
+</footer>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Дизайн начинается с цвета — Palette Studio</title>
+    <link rel="stylesheet" href="/static/style.css?v=2">
+</head>
+<body>
+
+<nav class="nav">
+    <a class="brand" href="/">Palette<span>Studio</span></a>
+    <div class="navlinks">
+        <a href="/">Главная</a>
+        <a href="/generator.html">Генератор</a>
+        <a href="/contrast.html">Контрастность</a>
+        <a href="/history.html">Мои палитры</a>
+        <a href="/login.html">Войти</a>
+    </div>
+</nav>
+
+<main class="container">
+    <section class="hero">
+        <div>
+            <div class="eyebrow">Palette & Design Tokens Generator</div>
+            <h1>Цветовая система, с которой всё становится проще.</h1>
+            <p class="lead">
+                Создавай гармоничные палитры, проверяй доступность
+                по WCAG и экспортируй готовые дизайн-токены
+                для своих проектов.
+            </p>
+            <div class="actions">
+                <a class="btn"
+                   data-auth-cta
+                   data-guest-label="Начать бесплатно"
+                   data-logged-label="Открыть генератор"
+                   data-logged-href="/generator.html"
+                   href="/register.html">
+                    Начать бесплатно
+                </a>
+            </div>
+        </div>
+        <div class="card">
+            <div class="palette">
+                <div class="swatch" style="background:#7966D8">#7966D8</div>
+                <div class="swatch" style="background:#B8A9F5">#B8A9F5</div>
+                <div class="swatch" style="background:#F2C6D8;color:#40334B">#F2C6D8</div>
+                <div class="swatch" style="background:#39334F">#39334F</div>
+            </div>
+            <h3>От изображения до дизайн-системы</h3>
+            <p>
+                Извлекай цвета с помощью K-means и превращай
+                их в переменные CSS и JSON.
+            </p>
+        </div>
+    </section>
+    <section class="section">
+        <div class="eyebrow">Возможности</div>
+        <h2>Всё необходимое для работы с цветом</h2>
+        <div class="grid">
+            <a class="card feature-link" href="/generator.html">
+                <h3>01 · Генератор</h3>
+                <p>Загрузи изображение или собери палитру вручную.</p>
+                <span>Открыть генератор →</span>
+            </a>
+            <a class="card feature-link" href="/contrast.html">
+                <h3>02 · WCAG</h3>
+                <p>Проверь контрастность текста и фона по стандарту WCAG 2.1.</p>
+                <span>Проверить контраст →</span>
+            </a>
+            <a class="card feature-link" href="/history.html">
+                <h3>03 · Мои палитры</h3>
+                <p>Сохраняй, просматривай и управляй цветовыми наборами.</p>
+                <span>Открыть палитры →</span>
+            </a>
+        </div>
+    </section>
+    <section class="section" id="recentPalettesSection" hidden>
+        <div class="eyebrow">Твоя коллекция</div>
+        <h2>Последние сохранённые палитры</h2>
+        <div id="recentPalettes" class="grid"></div>
+        <div class="actions">
+            <a class="btn secondary" href="/history.html">
+                Все мои палитры
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    Palette Studio · учебный проект по Python и ООП
+</footer>
+
+<template id="recentPaletteTemplate">
+    <div class="card recent-item">
+        <strong class="recent-name"></strong>
+        <span class="recent-count"></span>
+        <div class="mini-palette"></div>
+    </div>
+</template>
+
+<template id="emptyRecentTemplate">
+    <div class="card">
+        <h3>Пока нет сохранённых палитр</h3>
+        <p>Создай свою первую палитру в генераторе.</p>
+        <a class="btn" href="/generator.html">Создать палитру</a>
+    </div>
+</template>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

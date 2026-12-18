@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Генератор — Palette Studio</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><nav class="nav"><a class="brand" href="/">Palette<span>Studio</span></a><div class="navlinks"><a href="/">Главная</a><a href="/generator.html">Генератор</a><a href="/contrast.html">Контрастность</a><a href="/history.html">Мои палитры</a><a href="/login.html">Войти</a></div></nav>
+
+<main class="container"><div class="eyebrow">Color extraction</div><h1>Создай палитру</h1><div class="two">
+<div class="card"><h2>Из изображения</h2><div class="field"><label>Изображение (PNG/JPEG/WEBP, до 8 МБ)</label><input id="image" type="file" accept="image/png,image/jpeg,image/webp"></div>
+<div class="field"><label>Количество цветов</label><select id="count"><option>3</option><option selected>5</option><option>6</option><option>8</option><option>10</option></select></div><button class="btn" onclick="extract()">Извлечь цвета</button></div>
+<div class="card"><h2>Сохранение</h2><div class="field"><label>Название палитры</label><input id="paletteName" value="Моя палитра"></div><p>После извлечения можешь изменить любой цвет в палитре.</p><button class="btn secondary" onclick="savePalette()">Сохранить палитру</button></div></div>
+<div class="card section"><h2>Твоя палитра</h2><div id="swatches" class="swatches"></div><p id="message" class="message"></p></div></main>
+<footer class="footer">
+    Palette Studio · учебный проект по Python и ООП
+</footer>
+<template id="colorTemplate">
+    <div class="colorbox">
+        <input type="color" aria-label="Цвет палитры">
+        <small class="color-name">Определяем название...</small>
+        <small class="color-hex"></small>
+    </div>
+</template>
+<script src="/static/app.js"></script>
+</body>
+</html>

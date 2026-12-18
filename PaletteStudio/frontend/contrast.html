@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Проверка контрастности — Palette Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="nav">
+    <a class="brand" href="/">Palette<span>Studio</span></a>
+    <div class="navlinks">
+        <a href="/">Главная</a>
+        <a href="/generator.html">Генератор</a>
+        <a href="/contrast.html">Контрастность</a>
+        <a href="/history.html">Мои палитры</a>
+        <a href="/login.html">Войти</a>
+    </div>
+</nav>
+
+<main class="container">
+    <div class="eyebrow">Accessibility · WCAG 2.1</div>
+    <h1>Проверка контрастности</h1>
+    <p class="lead">
+        Выбери цвет текста и фона. Мы проверим, насколько хорошо
+        читается текст и соответствует ли сочетание цветов стандарту WCAG.
+    </p>
+    <div class="card contrast-card">
+        <div class="two">
+            <div class="field">
+                <label for="fg">Цвет текста</label>
+                <div class="picker-row">
+                    <input id="fg" type="color" value="#25223A">
+                    <div>
+                        <strong id="fgValue">#25223A</strong>
+                        <small id="fgName" class="color-name">Определяем название...</small>
+                    </div>
+                </div>
+            </div>
+            <div class="field">
+                <label for="bg">Цвет фона</label>
+                <div class="picker-row">
+                    <input id="bg" type="color" value="#FFFFFF">
+                    <div>
+                        <strong id="bgValue">#FFFFFF</strong>
+                        <small id="bgName" class="color-name">Определяем название...</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="contrastPreview" class="contrast-preview">
+            <h2>Пример текста</h2>
+            <p>
+                Так будет выглядеть текст выбранного цвета
+                на выбранном фоне.
+            </p>
+            <button class="preview-button" type="button">
+                Пример кнопки
+            </button>
+        </div>
+
+        <button class="btn" type="button" onclick="checkContrast()">
+            Проверить контрастность
+        </button>
+
+        <div id="contrastResult" class="contrast-result"
+             aria-live="polite" aria-atomic="true"></div>
+        <p id="message" class="result-message" aria-live="polite"></p>
+    </div>
+</main>
+
+<footer class="footer">
+    Palette Studio · учебный проект по Python и ООП
+</footer>
+
+<template id="contrastResultTemplate">
+    <div class="contrast-result-card">
+        <div class="contrast-result-heading">
+            <div>
+                <span class="result-label">Результат проверки</span>
+                <h2 data-field="title"></h2>
+            </div>
+            <span class="contrast-badge" data-field="status"></span>
+        </div>
+        <div class="contrast-ratio" data-field="ratio"></div>
+        <p class="contrast-description" data-field="description"></p>
+        <div class="contrast-colors">
+            <div>
+                <span>Цвет текста</span>
+                <strong data-field="foreground"></strong>
+            </div>
+            <div>
+                <span>Цвет фона</span>
+                <strong data-field="background"></strong>
+            </div>
+        </div>
+
+        <div class="wcag-details">
+            <h3>Технические результаты WCAG 2.1</h3>
+
+            <div class="wcag-row">
+                <span>AA — обычный текст</span>
+                <span data-check="aa_normal"></span>
+            </div>
+            <div class="wcag-row">
+                <span>AA — крупный текст</span>
+                <span data-check="aa_large"></span>
+            </div>
+            <div class="wcag-row">
+                <span>AAA — обычный текст</span>
+                <span data-check="aaa_normal"></span>
+            </div>
+            <div class="wcag-row">
+                <span>AAA — крупный текст</span>
+                <span data-check="aaa_large"></span>
+            </div>
+        </div>
+
+        <div class="wcag-explanation">
+            <strong>Что это означает?</strong>
+            <p>
+                Для обычного текста требуется контраст
+                не менее 4.5:1 для AA и 7:1 для AAA.
+                Для крупного текста — 3:1 для AA
+                и 4.5:1 для AAA.
+            </p>
+        </div>
+    </div>
+</template>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

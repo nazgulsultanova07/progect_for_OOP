@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>История — Palette Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<nav class="nav">
+    <a class="brand" href="/">Palette<span>Studio</span></a>
+    <div class="navlinks">
+        <a href="/">Главная</a>
+        <a href="/generator.html">Генератор</a>
+        <a href="/contrast.html">Контрастность</a>
+        <a href="/history.html">Мои палитры</a>
+        <a href="/login.html">Войти</a>
+    </div>
+</nav>
+
+<main class="container">
+    <div class="eyebrow">Your library</div>
+    <h1>История палитр</h1>
+    <p id="message" class="message"></p>
+    <div id="history" class="grid"></div>
+</main>
+
+<template id="paletteTemplate">
+    <article class="card palette-card">
+        <h3 class="palette-title"></h3>
+        <div class="palette"></div>
+        <p class="palette-date"></p>
+        <div class="palette-actions">
+            <button class="btn css-button">Скачать CSS</button>
+            <button class="btn json-button">Скачать JSON</button>
+            <button class="btn secondary delete-button">Удалить</button>
+        </div>
+    </article>
+</template>
+
+<template id="emptyHistoryTemplate">
+    <div class="card">
+        <h3>Пока нет сохранённых палитр</h3>
+        <p>Создай первую палитру в генераторе — она появится здесь.</p>
+        <a class="btn" href="/generator.html">Открыть генератор</a>
+    </div>
+</template>
+
+<footer class="footer">
+    Palette Studio · учебный проект по Python и ООП
+</footer>
+
+<!-- Сначала загружаем JavaScript с функциями -->
+<script src="/static/app.js"></script>
+
+</body>
+</html>

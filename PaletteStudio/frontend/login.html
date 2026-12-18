@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Вход — Palette Studio</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><nav class="nav"><a class="brand" href="/">Palette<span>Studio</span></a><div class="navlinks"><a href="/">Главная</a><a href="/generator.html">Генератор</a><a href="/contrast.html">Контрастность</a><a href="/history.html">Мои палитры</a><a href="/analytics.html">Аналитика</a><a href="/login.html">Войти</a></div></nav>
+<main class="container"><div class="card form"><div class="eyebrow">С возвращением</div><h2>Войти в Palette Studio</h2>
+<div class="field"><label>Email</label><input id="email" type="email" placeholder="name@example.com"></div>
+<div class="field"><label>Пароль</label><input id="password" type="password" placeholder="Минимум 8 символов"></div>
+<button class="btn" onclick="login()">Войти</button><p id="message" class="message"></p><p>Нет аккаунта? <a href="/register.html">Зарегистрироваться</a></p></div></main>
+<footer class="footer">Palette Studio · учебный проект по Python и ООП</footer>
+<script src="/static/app.js"></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вход — Palette Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<nav class="nav">
+    <a class="brand" href="/">Palette<span>Studio</span></a>
+    <div class="navlinks">
+        <a href="/">Главная</a>
+        <a href="/generator.html">Генератор</a>
+        <a href="/contrast.html">Контрастность</a>
+        <a href="/history.html">Мои палитры</a>
+        <a href="/login.html">Войти</a>
+    </div>
+</nav>
+<main class="container">
+    <section class="card form">
+        <div class="eyebrow">С возвращением</div>
+        <h1>Рады тебя видеть!</h1>
+        <p class="lead">
+            Войди в аккаунт, чтобы продолжить работу
+            со своими цветовыми палитрами.
+        </p>
+        <div class="field">
+            <label for="email">Email</label>
+            <input
+                id="email"
+                type="email"
+                placeholder="name@example.com"
+                autocomplete="email"
+                required
+            >
+        </div>
+        <div class="field">
+            <label for="password">Пароль</label>
+            <input
+                id="password"
+                type="password"
+                placeholder="Введи пароль"
+                autocomplete="current-password"
+                required
+            >
+        </div>
+        <button class="btn" onclick="login()">Войти</button>
+        <p id="message" class="message" aria-live="polite"></p>
+        <p class="form-footer">
+            Нет аккаунта?
+            <a href="/register.html">Зарегистрироваться</a>
+        </p>
+    </section>
+</main>
+
+<footer class="footer">
+    Palette Studio · учебный проект по Python и ООП
+</footer>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
