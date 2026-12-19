@@ -39,7 +39,6 @@ def frontend_page(page: str):
         "dashboard",
         "generator",
         "contrast",
-        "tokens",
         "history"
     }
 
